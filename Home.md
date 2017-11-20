@@ -30,3 +30,7 @@ where `<ROLEID>` is the name you will use to assume the role, `<ROLEARN>` is the
 `assume_role <TAB>`
 - Instead of assuming the role on the commandcli, you can also get a URL intended for pasting into a browser, giving you access to the AWS Console:  
 `get_console_url <TAB>`
+
+# Feedback
+
+Please open an issue if you have some feedback for us.
